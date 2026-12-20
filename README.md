@@ -1,34 +1,12 @@
-# Muhammad Hamza Daud
+### Hi there! 👋
 
-MSc Mechanical Engineer looking for a job/internship in mechanical engineering.
+I'm Muhammad Hamza Daud, an MSc Mechanical Engineer with a focus on CAD design, FEM simulation, and precision machining. Welcome to my GitHub profile! Here is a little about me:
 
-## Skills
+- 🔭 I'm currently working on research into form accuracy and cutting forces in turning processes.
+- 🌱 I'm currently learning German while continuing my studies at TU Chemnitz.
+- 👯 I'm open to collaborating on mechanical engineering projects, and I'm looking for a job or internship opportunity in the Chemnitz area.
+- 🤔 If you have any questions about CAD, FEM simulation, or precision machining, feel free to ask.
+- 📫 You can reach me by email at [hamzadaud1100.edu@gmail.com](mailto:hamzadaud1100.edu@gmail.com).
+- 😄 Fun fact: my studies and research have taken me across Pakistan, Hungary, Germany, Poland, France, and Slovenia.
 
-- Siemens NX
-- NX Nastran
-- ANSYS
-- Creo
-- SolidWorks
-- Python
-
-CAD, FEM and precision machining.
-
-## Research
-
-- Form accuracy in precision machining
-- Brake disc thermal analysis
-
-## Publications
-
-2025 publications on form accuracy/cutting forces in turning and arch stability.
-
-## Education
-
-- MSc Mechanical Engineering (CAD/CAM), University of Miskolc
-- BE Mechanical Engineering, NUST
-- MSc Advanced Manufacturing, TU Chemnitz (ongoing)
-
-## Connect
-
-- LinkedIn: https://www.linkedin.com/in/muhammad-hamza-daud
-- ORCID: https://orcid.org/0009-0002-7932-2135
+You can also visit my personal website at [hamzadaud1.github.io](https://hamzadaud1.github.io/) to learn more about my work and projects.
